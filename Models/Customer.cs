@@ -2,6 +2,8 @@
 
 public class Customer
 {
+    public string UserId { get; set; }
+    public User? User { get; set; }
     public int Id { get; set; }
     public string Name { get; set; } = string.Empty;
     public string? Address { get; set; }
